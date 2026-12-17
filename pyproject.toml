@@ -1,0 +1,15 @@
+[project]
+name = "rheem-econet-ble"
+version = "0.1.0"
+description = "Read-only Bluetooth logger for Rheem/Ruud EcoNet HVAC equipment"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["bleak>=0.22", "paho-mqtt>=2.0"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
